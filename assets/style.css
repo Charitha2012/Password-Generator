@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color: #002339;
+    color: #fff;
+}
+.container{
+    margin: 12%;
+    width: 90%;
+    max-width: 700px;
+}
+.display{
+    width: 100%;
+    background: #fff;
+    color: #333;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px;
+    border-radius: 10px;
+
+}
+.display textarea {
+    border: 0;
+    font-size: 24px;
+    outline: 0;
+    width: 100%; /* Make textarea take full width */
+    height: 150px; /* Increase height as needed */
+    resize: none; /* Disable manual resizing */
+    padding: 10px; /* Add padding for better readability */
+    font-family: inherit; /* Use the same font as the rest of the page */
+}
+.container h1{
+    font-weight: 500;
+    font-size: 50px;
+}
+.container h1 span{
+   color: #019f55;
+   border-bottom: 2px solid #019f55;
+   padding-bottom:7px ; 
+}
+.display img{
+    width:30px;
+}
+.display input{
+    border: 0;
+     font-size: 24px;
+     outline: 0;
+}
+.container button img{
+    width: 30px;
+    margin-right: 10px;
+
+}
+.container button{
+    border: 0;
+    outline: 0;
+    background: #019f55;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 25px;
+    cursor: pointer;
+    border: 5px;
+}
+#copyMsg {
+    color: #019f55;
+    margin-top: 10px;
+    display: none;  /* Hidden by default */
+    font-size: 16px;
+    text-align: center;
+}
+.container label {
+    font-size: 18px;
+    color: #019f55;
+    margin-bottom: 10px;
+    display: block; /* Ensure it takes up its own line */
+}
+.container input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid #019f55;
+    border-radius: 5px;
+    outline: none;
+    background-color: #f5f5f5;
+    color: #333;
+    margin-bottom: 20px; /* Add space between input and the next element */
+}
+
+/* Change border color on focus */
+.container input[type="number"]:focus {
+    border-color: #002339;
+}
+@media (max-width: 768px) {
+    .container {
+        margin: 5%;
+        width: 95%;
+    }
+
+    .container h1 {
+        font-size: 36px;
+    }
+
+    .display textarea {
+        font-size: 20px;
+        height: 120px;
+    }
+
+    .container button {
+        padding: 14px 20px;
+    }
+}
+
+/* For mobile devices */
+@media (max-width: 480px) {
+    .container {
+        margin: 5%;
+        width: 100%;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+
+    .display textarea {
+        font-size: 18px;
+        height: 100px;
+    }
+
+    .container button {
+        padding: 12px 18px;
+    }
+
+    /* Adjust the label and input for a better mobile layout */
+    .container label {
+        font-size: 16px;
+    }
+
+    .container input[type="number"] {
+        font-size: 16px;
+        padding: 8px;
+    }
+}
